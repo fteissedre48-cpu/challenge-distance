@@ -1,0 +1,11 @@
+# Données personnelles des élèves : ne jamais publier sur GitHub
+reglages-*.json
+*.xlsx
+*.xls
+*.ods
+*.csv
+
+# Fichiers locaux
+.claude/
+Thumbs.db
+desktop.ini
